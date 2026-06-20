@@ -87,6 +87,7 @@ pip install numpy pandas
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `attendance.csv` | Generated output |
 | `checkpoints` | Generated output |
 | `employees.csv` | Generated output |
@@ -102,7 +103,7 @@ pip install numpy pandas
 
 - **Lines of code**: 383
 - **Functions**: 21
-- **Output files**: 8
+- **Output files**: 9
 
 ---
 
