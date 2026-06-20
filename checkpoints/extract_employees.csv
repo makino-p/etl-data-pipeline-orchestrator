@@ -1,0 +1,301 @@
+emp_id,name,dept,role,hire_date,salary,manager_id
+1,David Davis,Marketing,Manager,2012-03-07,85000,
+2,Laura Smith,IT,System Admin,2017-11-15,65000,
+3,Michael Rodriguez,IT,System Admin,2022-10-07,65000,2.0
+4,Emily Davis,Marketing,Coordinator,2010-04-04,45000,
+5,Sarah Williams,Sales,Representative,2019-03-24,50000,4.0
+6,Jane Martinez,Finance,Manager,2013-05-20,95000,
+7,Sarah Williams,Sales,Executive,2020-04-02,60000,6.0
+8,Jane Johnson,IT,Engineer,2020-10-23,75000,
+9,Emily Davis,Marketing,Analyst,2017-04-25,60000,2.0
+10,Robert Brown,Operations,Coordinator,2010-12-01,40000,
+11,Michael Johnson,HR,Recruiter,2010-10-09,50000,5.0
+12,Jessica Martinez,IT,Developer,2010-01-24,70000,
+13,Jane Miller,Finance,Accountant,2018-03-16,55000,5.0
+14,Laura Johnson,Marketing,Analyst,2010-03-17,60000,
+15,Jessica Johnson,Sales,Manager,2022-03-17,90000,1.0
+16,David Rodriguez,Operations,Coordinator,2016-11-21,40000,4.0
+17,Emily Smith,Operations,Manager,2015-01-04,80000,3.0
+18,James Johnson,HR,HR Manager,2010-04-01,80000,
+19,Michael Williams,Sales,Executive,2018-11-16,60000,
+20,Laura Miller,IT,Developer,2011-09-12,70000,2.0
+21,Jessica Jones,Finance,Accountant,2015-11-29,55000,14.0
+22,Michael Jones,Finance,Accountant,2014-12-09,55000,
+23,Emily Smith,HR,Recruiter,2020-10-27,50000,2.0
+24,Robert Miller,HR,Payroll Specialist,2016-01-20,55000,
+25,Emily Smith,Marketing,Manager,2016-09-11,85000,18.0
+26,Laura Martinez,Engineering,Engineer,2022-12-14,80000,7.0
+27,Jane Jones,Sales,Representative,2015-07-01,50000,
+28,Sarah Brown,Finance,Manager,2016-11-21,95000,27.0
+29,Emily Johnson,HR,Recruiter,2013-05-12,50000,21.0
+30,Jane Garcia,Finance,Accountant,2014-12-04,55000,23.0
+31,Michael Johnson,Sales,Representative,2012-10-30,50000,
+32,James Garcia,Finance,Accountant,2014-09-10,55000,20.0
+33,David Smith,IT,Engineer,2020-03-31,75000,
+34,Jessica Smith,Sales,Representative,2015-10-04,50000,29.0
+35,Laura Williams,Finance,Accountant,2017-08-07,55000,
+36,Jessica Johnson,IT,System Admin,2013-12-25,65000,
+37,Sarah Smith,IT,Engineer,2015-04-29,75000,
+38,Jane Williams,Marketing,Coordinator,2013-12-30,45000,
+39,John Williams,HR,Payroll Specialist,2014-12-27,55000,
+40,Sarah Davis,Operations,Manager,2016-03-26,80000,20.0
+41,Emily Garcia,IT,System Admin,2015-04-22,65000,32.0
+42,Emily Rodriguez,IT,System Admin,2018-09-06,65000,33.0
+43,Robert Johnson,Marketing,Manager,2017-06-10,85000,
+44,Jane Davis,Marketing,Coordinator,2010-10-08,45000,
+45,David Rodriguez,Operations,Coordinator,2011-12-11,40000,8.0
+46,James Jones,Operations,Manager,2012-09-28,80000,
+47,Emily Miller,Marketing,Analyst,2020-03-30,60000,
+48,David Davis,HR,HR Manager,2013-11-18,80000,25.0
+49,Sarah Smith,Marketing,Coordinator,2014-07-13,45000,42.0
+50,Jessica Miller,Marketing,Manager,2021-12-31,85000,33.0
+51,John Rodriguez,Finance,Accountant,2017-02-06,55000,14.0
+52,Jane Martinez,Operations,Coordinator,2012-12-13,40000,50.0
+53,John Brown,HR,Payroll Specialist,2022-12-28,55000,
+54,Michael Johnson,IT,System Admin,2010-12-27,65000,
+55,Jane Davis,IT,System Admin,2015-04-25,65000,35.0
+56,John Rodriguez,Finance,Analyst,2022-02-23,65000,
+57,James Brown,Marketing,Analyst,2020-08-04,60000,36.0
+58,Robert Johnson,IT,Engineer,2014-05-06,75000,
+59,John Martinez,Marketing,Manager,2019-04-22,85000,
+60,John Williams,Sales,Executive,2018-06-10,60000,48.0
+61,John Smith,Sales,Representative,2019-05-23,50000,
+62,David Smith,Sales,Manager,2020-02-13,90000,44.0
+63,Robert Miller,Marketing,Analyst,2012-04-18,60000,8.0
+64,Jane Brown,IT,System Admin,2013-07-24,65000,
+65,Jane Jones,Sales,Representative,2018-12-26,50000,
+66,James Miller,HR,Recruiter,2021-05-13,50000,
+67,John Martinez,IT,System Admin,2010-05-10,65000,35.0
+68,Laura Jones,Marketing,Coordinator,2012-07-05,45000,
+69,James Davis,Engineering,Engineer,2011-05-14,80000,47.0
+70,David Jones,Operations,Manager,2010-05-16,80000,
+71,Robert Smith,Finance,Accountant,2016-07-31,55000,
+72,James Brown,Finance,Accountant,2021-07-14,55000,
+73,Robert Williams,Marketing,Manager,2019-11-24,85000,
+74,David Davis,IT,Engineer,2010-11-05,75000,22.0
+75,Michael Johnson,HR,Payroll Specialist,2013-05-08,55000,36.0
+76,Jane Garcia,Marketing,Manager,2017-03-12,85000,30.0
+77,Laura Johnson,IT,Developer,2022-12-22,70000,
+78,James Davis,Sales,Manager,2010-12-02,90000,66.0
+79,Michael Davis,HR,Payroll Specialist,2012-02-21,55000,18.0
+80,David Rodriguez,Finance,Accountant,2016-01-21,55000,
+81,Robert Garcia,Marketing,Manager,2016-05-29,85000,34.0
+82,Michael Brown,Sales,Executive,2018-04-30,60000,36.0
+83,Laura Jones,HR,HR Manager,2014-01-08,80000,
+84,Jane Brown,Operations,Coordinator,2020-01-06,40000,28.0
+85,Robert Davis,IT,System Admin,2019-06-18,65000,66.0
+86,John Brown,IT,System Admin,2014-11-07,65000,20.0
+87,David Rodriguez,Marketing,Analyst,2021-12-05,60000,
+88,Sarah Miller,Engineering,Senior Engineer,2010-04-07,95000,
+89,David Brown,Engineering,Manager,2010-09-29,110000,
+90,James Smith,Marketing,Coordinator,2020-07-28,45000,
+91,John Rodriguez,Marketing,Manager,2016-09-28,85000,15.0
+92,Michael Davis,Sales,Manager,2017-09-22,90000,
+93,Emily Brown,Operations,Manager,2022-03-01,80000,46.0
+94,Laura Smith,Operations,Manager,2017-05-18,80000,1.0
+95,Jessica Williams,Sales,Executive,2010-12-23,60000,52.0
+96,John Jones,Sales,Executive,2013-01-24,60000,19.0
+97,James Miller,Sales,Executive,2019-03-03,60000,33.0
+98,John Garcia,HR,HR Manager,2010-04-14,80000,
+99,James Brown,Sales,Representative,2010-11-05,50000,29.0
+100,John Brown,IT,Engineer,2018-09-18,75000,
+101,Jane Miller,HR,HR Manager,2016-07-04,80000,
+102,Michael Smith,IT,Developer,2011-02-09,70000,
+103,Laura Brown,Engineering,Manager,2012-11-04,110000,
+104,Emily Smith,IT,Engineer,2017-05-07,75000,22.0
+105,Jessica Rodriguez,IT,Developer,2014-02-11,70000,98.0
+106,David Rodriguez,Engineering,Manager,2012-02-18,110000,34.0
+107,John Williams,Marketing,Manager,2022-02-11,85000,61.0
+108,Michael Johnson,HR,Recruiter,2021-04-17,50000,12.0
+109,James Miller,HR,Payroll Specialist,2015-02-20,55000,96.0
+110,Jane Brown,Engineering,Manager,2012-12-25,110000,
+111,David Davis,Marketing,Analyst,2021-04-07,60000,78.0
+112,Robert Martinez,HR,Payroll Specialist,2018-03-14,55000,93.0
+113,Laura Miller,Marketing,Analyst,2010-12-28,60000,
+114,Robert Garcia,Engineering,Senior Engineer,2019-03-17,95000,14.0
+115,John Garcia,Operations,Manager,2010-10-01,80000,49.0
+116,Michael Davis,Operations,Coordinator,2015-11-19,40000,21.0
+117,Laura Jones,Sales,Representative,2017-08-25,50000,37.0
+118,David Rodriguez,Marketing,Coordinator,2011-09-02,45000,30.0
+119,Jane Miller,HR,Recruiter,2019-11-12,50000,74.0
+120,Laura Martinez,Marketing,Analyst,2015-01-01,60000,11.0
+121,Sarah Miller,Marketing,Manager,2020-02-11,85000,
+122,David Rodriguez,HR,HR Manager,2010-11-03,80000,
+123,Robert Davis,IT,Engineer,2014-10-01,75000,
+124,David Davis,Engineering,Senior Engineer,2022-05-08,95000,113.0
+125,David Jones,Finance,Analyst,2021-05-10,65000,
+126,Emily Rodriguez,Operations,Coordinator,2011-06-20,40000,121.0
+127,Laura Rodriguez,Marketing,Manager,2015-07-23,85000,
+128,Sarah Davis,IT,System Admin,2020-02-15,65000,
+129,Michael Jones,Sales,Executive,2014-05-29,60000,
+130,Emily Johnson,IT,Developer,2015-08-16,70000,
+131,Jane Smith,Sales,Executive,2021-12-06,60000,6.0
+132,Sarah Rodriguez,HR,HR Manager,2014-05-20,80000,
+133,James Brown,Engineering,Senior Engineer,2018-08-01,95000,
+134,Michael Rodriguez,IT,System Admin,2011-07-29,65000,
+135,David Garcia,IT,Engineer,2019-09-13,75000,134.0
+136,Sarah Martinez,Operations,Manager,2015-04-18,80000,
+137,Sarah Jones,Finance,Manager,2010-03-22,95000,
+138,David Johnson,Engineering,Senior Engineer,2018-08-21,95000,
+139,Laura Martinez,Sales,Representative,2012-02-03,50000,82.0
+140,Jessica Davis,IT,Engineer,2014-05-14,75000,33.0
+141,Sarah Jones,Sales,Representative,2019-06-01,50000,34.0
+142,Robert Smith,Sales,Manager,2014-01-14,90000,
+143,James Martinez,Engineering,Engineer,2013-09-22,80000,
+144,John Smith,Operations,Coordinator,2014-10-02,40000,
+145,Jane Johnson,Operations,Manager,2015-12-27,80000,
+146,Jessica Garcia,Engineering,Engineer,2014-11-27,80000,
+147,James Jones,IT,Engineer,2015-06-11,75000,
+148,Jane Brown,Sales,Representative,2010-11-17,50000,103.0
+149,Emily Garcia,Finance,Manager,2016-06-05,95000,
+150,Robert Davis,HR,Payroll Specialist,2022-05-12,55000,
+151,Robert Brown,Marketing,Analyst,2017-09-05,60000,57.0
+152,Emily Davis,HR,Payroll Specialist,2017-01-12,55000,
+153,Laura Williams,Marketing,Analyst,2020-08-17,60000,
+154,James Jones,Engineering,Senior Engineer,2011-01-08,95000,138.0
+155,Jessica Brown,Operations,Coordinator,2012-02-24,40000,15.0
+156,Jane Williams,IT,System Admin,2012-03-03,65000,5.0
+157,Robert Johnson,HR,HR Manager,2017-02-10,80000,78.0
+158,James Davis,Engineering,Engineer,2019-05-12,80000,
+159,James Davis,HR,HR Manager,2019-01-07,80000,
+160,David Martinez,Operations,Coordinator,2017-05-03,40000,
+161,Jessica Davis,HR,Recruiter,2022-01-20,50000,
+162,Sarah Williams,Engineering,Engineer,2015-05-04,80000,
+163,David Martinez,IT,Developer,2013-02-05,70000,
+164,David Rodriguez,HR,Recruiter,2022-03-22,50000,130.0
+165,Michael Brown,HR,Recruiter,2015-05-02,50000,
+166,Emily Brown,Engineering,Senior Engineer,2022-06-04,95000,39.0
+167,James Brown,Operations,Coordinator,2011-04-19,40000,76.0
+168,James Rodriguez,IT,Developer,2017-09-26,70000,
+169,James Davis,HR,HR Manager,2018-07-12,80000,
+170,Jessica Rodriguez,HR,Recruiter,2016-10-05,50000,
+171,Robert Jones,HR,Recruiter,2020-05-31,50000,
+172,Emily Smith,Engineering,Manager,2013-07-25,110000,
+173,Sarah Davis,Sales,Representative,2010-12-19,50000,79.0
+174,Jessica Johnson,Engineering,Senior Engineer,2018-01-03,95000,
+175,James Davis,Sales,Representative,2010-05-24,50000,
+176,Laura Garcia,IT,Developer,2015-02-09,70000,87.0
+177,Emily Garcia,Marketing,Analyst,2017-06-25,60000,60.0
+178,Jessica Jones,HR,HR Manager,2016-03-08,80000,48.0
+179,Robert Miller,Marketing,Analyst,2018-08-08,60000,89.0
+180,David Johnson,Engineering,Engineer,2012-11-21,80000,114.0
+181,James Johnson,IT,Engineer,2019-12-11,75000,
+182,John Garcia,Engineering,Senior Engineer,2019-01-26,95000,
+183,Jane Johnson,IT,System Admin,2010-07-07,65000,158.0
+184,Jane Martinez,HR,Payroll Specialist,2011-06-23,55000,
+185,Jane Johnson,IT,System Admin,2010-12-23,65000,
+186,Michael Smith,Sales,Executive,2022-04-09,60000,
+187,Sarah Garcia,Operations,Coordinator,2011-08-09,40000,125.0
+188,Robert Jones,Marketing,Analyst,2010-11-11,60000,39.0
+189,Laura Davis,Sales,Manager,2012-07-22,90000,
+190,Jane Martinez,IT,Developer,2022-05-06,70000,
+191,Jessica Garcia,IT,System Admin,2022-04-28,65000,72.0
+192,Laura Martinez,Marketing,Coordinator,2011-01-18,45000,
+193,Emily Garcia,Sales,Representative,2011-07-28,50000,8.0
+194,Michael Brown,HR,HR Manager,2016-04-03,80000,
+195,Laura Johnson,Operations,Manager,2015-08-05,80000,
+196,Jane Williams,Finance,Analyst,2022-03-17,65000,190.0
+197,David Brown,Operations,Coordinator,2019-04-26,40000,147.0
+198,Robert Brown,Sales,Manager,2013-09-13,90000,
+199,John Williams,Engineering,Engineer,2022-02-25,80000,51.0
+200,James Garcia,Operations,Coordinator,2021-02-28,40000,48.0
+201,James Davis,Sales,Representative,2017-10-14,50000,110.0
+202,Emily Jones,Marketing,Analyst,2010-10-18,60000,
+203,John Davis,Marketing,Coordinator,2012-08-31,45000,34.0
+204,Emily Davis,HR,Payroll Specialist,2021-08-05,55000,
+205,David Garcia,Finance,Accountant,2019-12-27,55000,23.0
+206,Jessica Brown,Operations,Coordinator,2017-08-13,40000,101.0
+207,John Miller,Engineering,Manager,2021-03-05,110000,21.0
+208,David Rodriguez,Engineering,Senior Engineer,2013-11-19,95000,119.0
+209,Robert Davis,Sales,Executive,2017-10-24,60000,
+210,John Martinez,Engineering,Senior Engineer,2019-11-10,95000,
+211,Sarah Martinez,Engineering,Manager,2021-02-13,110000,
+212,Jessica Brown,Operations,Coordinator,2021-05-30,40000,
+213,Sarah Davis,Operations,Manager,2022-09-19,80000,
+214,Jessica Miller,Engineering,Engineer,2014-11-30,80000,171.0
+215,Robert Jones,Operations,Manager,2017-03-11,80000,
+216,Sarah Jones,HR,Recruiter,2010-03-04,50000,
+217,James Williams,Operations,Coordinator,2017-06-09,40000,173.0
+218,James Martinez,Operations,Manager,2021-11-19,80000,
+219,Laura Smith,Marketing,Coordinator,2019-10-01,45000,100.0
+220,Sarah Garcia,Finance,Manager,2018-12-09,95000,111.0
+221,Robert Johnson,Finance,Accountant,2015-08-13,55000,106.0
+222,Jane Johnson,IT,Engineer,2018-12-17,75000,
+223,James Johnson,Marketing,Manager,2012-12-06,85000,
+224,Robert Rodriguez,IT,Developer,2011-06-04,70000,39.0
+225,Robert Miller,Marketing,Analyst,2015-11-18,60000,125.0
+226,Michael Garcia,Sales,Representative,2019-11-23,50000,210.0
+227,Michael Johnson,Finance,Accountant,2017-06-06,55000,32.0
+228,Michael Davis,Marketing,Manager,2018-07-30,85000,
+229,David Johnson,IT,Developer,2019-08-02,70000,139.0
+230,Jane Brown,Marketing,Coordinator,2020-05-19,45000,169.0
+231,Jane Williams,Operations,Coordinator,2020-09-23,40000,
+232,David Miller,Marketing,Coordinator,2022-02-05,45000,
+233,Michael Smith,Marketing,Manager,2021-04-16,85000,153.0
+234,John Smith,HR,HR Manager,2013-05-18,80000,
+235,Jane Johnson,IT,Developer,2016-10-20,70000,13.0
+236,James Williams,Engineering,Senior Engineer,2012-09-21,95000,155.0
+237,James Rodriguez,HR,Payroll Specialist,2019-05-31,55000,
+238,David Rodriguez,IT,System Admin,2022-04-06,65000,210.0
+239,Sarah Davis,Marketing,Coordinator,2022-01-02,45000,219.0
+240,David Rodriguez,Engineering,Engineer,2016-01-29,80000,213.0
+241,Robert Rodriguez,Operations,Coordinator,2020-12-02,40000,
+242,Robert Davis,Finance,Manager,2022-08-18,95000,191.0
+243,Sarah Rodriguez,HR,Recruiter,2010-09-08,50000,185.0
+244,Emily Garcia,IT,Developer,2018-08-18,70000,237.0
+245,Emily Rodriguez,HR,Payroll Specialist,2019-05-14,55000,
+246,David Miller,IT,Engineer,2020-07-26,75000,
+247,Michael Rodriguez,Operations,Coordinator,2013-05-03,40000,
+248,Jessica Miller,HR,Payroll Specialist,2011-12-17,55000,
+249,Jessica Brown,Finance,Manager,2011-01-03,95000,
+250,Sarah Garcia,Finance,Manager,2017-10-30,95000,
+251,Laura Davis,Sales,Executive,2015-05-11,60000,18.0
+252,David Miller,HR,HR Manager,2017-10-17,80000,41.0
+253,Sarah Martinez,Operations,Manager,2011-10-07,80000,149.0
+254,Sarah Johnson,HR,Payroll Specialist,2021-03-13,55000,104.0
+255,Emily Miller,Finance,Accountant,2011-04-15,55000,
+256,Laura Garcia,Engineering,Senior Engineer,2011-11-09,95000,
+257,Robert Davis,Operations,Coordinator,2010-06-16,40000,
+258,John Martinez,Marketing,Manager,2011-06-02,85000,94.0
+259,Robert Brown,HR,HR Manager,2011-08-25,80000,
+260,Michael Garcia,Engineering,Manager,2022-03-09,110000,4.0
+261,James Rodriguez,IT,System Admin,2018-06-01,65000,
+262,John Smith,Marketing,Analyst,2016-12-12,60000,44.0
+263,Emily Davis,Operations,Coordinator,2011-01-08,40000,
+264,Jane Brown,Finance,Accountant,2020-03-18,55000,
+265,Robert Miller,HR,Payroll Specialist,2020-09-10,55000,
+266,Sarah Garcia,Operations,Coordinator,2019-04-28,40000,
+267,Michael Davis,IT,Engineer,2015-05-18,75000,210.0
+268,Michael Jones,IT,Developer,2013-11-14,70000,
+269,Sarah Davis,Sales,Manager,2013-02-10,90000,177.0
+270,Michael Davis,Operations,Manager,2018-06-08,80000,221.0
+271,Emily Johnson,Sales,Representative,2021-07-17,50000,269.0
+272,John Brown,Engineering,Engineer,2012-09-23,80000,252.0
+273,Sarah Jones,Sales,Manager,2019-06-11,90000,34.0
+274,David Miller,HR,HR Manager,2020-07-15,80000,94.0
+275,Jane Williams,IT,Engineer,2013-01-26,75000,140.0
+276,Michael Davis,Operations,Manager,2022-02-02,80000,
+277,Sarah Jones,Operations,Manager,2020-10-23,80000,
+278,Emily Rodriguez,Engineering,Engineer,2016-02-18,80000,197.0
+279,Michael Jones,IT,Engineer,2010-06-06,75000,33.0
+280,Laura Johnson,Sales,Representative,2022-07-17,50000,
+281,James Jones,IT,Developer,2012-08-31,70000,
+282,David Miller,Finance,Manager,2019-04-15,95000,142.0
+283,Jane Johnson,Operations,Coordinator,2018-03-20,40000,
+284,David Garcia,IT,Engineer,2018-10-30,75000,
+285,Michael Garcia,IT,Engineer,2015-05-28,75000,144.0
+286,Jessica Rodriguez,Marketing,Manager,2010-12-27,85000,
+287,Michael Jones,Sales,Manager,2019-01-30,90000,98.0
+288,Jane Johnson,Sales,Executive,2011-09-18,60000,
+289,Jane Davis,Sales,Executive,2015-11-25,60000,215.0
+290,David Rodriguez,HR,Recruiter,2019-06-05,50000,
+291,Jane Johnson,IT,Developer,2011-05-23,70000,242.0
+292,David Garcia,Engineering,Engineer,2013-08-22,80000,277.0
+293,Jessica Brown,Finance,Accountant,2013-05-02,55000,
+294,Michael Jones,Marketing,Manager,2012-07-21,85000,7.0
+295,Emily Williams,Sales,Executive,2017-07-27,60000,229.0
+296,James Johnson,HR,Recruiter,2014-04-09,50000,
+297,Sarah Rodriguez,Sales,Executive,2016-02-09,60000,
+298,Sarah Smith,HR,Payroll Specialist,2021-11-12,55000,
+299,Michael Garcia,Marketing,Analyst,2017-12-24,60000,103.0
+300,Robert Miller,Operations,Manager,2017-10-20,80000,61.0

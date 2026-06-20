@@ -1,0 +1,25 @@
+timestamp,stage,status,rows_in,rows_out,elapsed_seconds
+2026-06-20 11:57:17,extract_employees,ERROR: 'PipelineOrchestrator' object has no attribute '_checkpoint',0,0,0.0
+2026-06-20 11:58:12,extract_employees,"ERROR: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - `Import pyarrow` failed. pyarrow is required for parquet support. Use pip or conda to install the pyarrow package.
+ - `Import fastparquet` failed. fastparquet is required for parquet support. Use pip or conda to install the fastparquet package.",0,0,0.0
+2026-06-20 11:59:08,extract_employees,SUCCESS,0,300,0.0
+2026-06-20 11:59:08,extract_attendance,SUCCESS,0,6000,0.04
+2026-06-20 11:59:08,extract_rates,SUCCESS,0,20,0.0
+2026-06-20 11:59:08,clean_employees,SUCCESS,0,300,0.0
+2026-06-20 11:59:08,clean_attendance,SUCCESS,0,6000,0.05
+2026-06-20 11:59:08,join_data,SUCCESS,0,6000,0.09
+2026-06-20 11:59:08,calculate_payroll,SUCCESS,0,6000,0.11
+2026-06-20 11:59:08,aggregate_monthly,SUCCESS,0,300,0.04
+2026-06-20 11:59:12,load_report,ERROR: Stage load_report produced empty DataFrame,0,0,3.69
+2026-06-20 12:00:22,extract_employees,SUCCESS,0,300,0.0
+2026-06-20 12:00:22,extract_attendance,SUCCESS,0,6000,0.03
+2026-06-20 12:00:22,extract_rates,SUCCESS,0,20,0.0
+2026-06-20 12:00:22,clean_employees,SUCCESS,0,300,0.0
+2026-06-20 12:00:22,clean_attendance,SUCCESS,0,6000,0.05
+2026-06-20 12:00:22,join_data,SUCCESS,0,6000,0.08
+2026-06-20 12:00:22,calculate_payroll,SUCCESS,0,6000,0.11
+2026-06-20 12:00:22,aggregate_monthly,SUCCESS,0,300,0.03
+2026-06-20 12:00:26,load_report,SUCCESS,0,300,3.17
